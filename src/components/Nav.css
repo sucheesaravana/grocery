@@ -1,0 +1,86 @@
+.navbar{
+    width: 90%;
+    margin: 30px auto;
+    padding: 22px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f6d8cc;
+    border-radius: 10px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+
+.nav-logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo-icon{
+    color: #ff7b54;
+    font-size: 18px;
+}
+
+.nav-logo h2{
+    color: #2e8b57;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Nav Links */
+
+.nav-links{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: #2e8b57;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+/* Hover Red */
+
+.nav-links li a:hover{
+    color: red;
+}
+
+/* Icons */
+
+.nav-icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.icon{
+    font-size: 16px;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon:hover{
+    color: #ff7b54;
+}
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Active Link */
+
+.nav-links a.active {
+  color: red;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}

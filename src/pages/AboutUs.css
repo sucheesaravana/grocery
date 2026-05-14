@@ -1,0 +1,46 @@
+.about-section{
+    width: 90%;
+    margin: 60px auto;
+    padding: 40px;
+    background: #fdf1eb;
+    border-radius: 10px;
+}
+
+/* Title */
+
+.about-title{
+    text-align: center;
+    color: #2e8b57;
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+/* Image */
+
+.about-image{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.about-image img{
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Content */
+
+.about-content{
+    width: 80%;
+    margin: auto;
+}
+
+.about-content p{
+    color: #2e8b57;
+    font-size: 18px;
+    line-height: 32px;
+    margin-bottom: 25px;
+    text-align: justify;
+}

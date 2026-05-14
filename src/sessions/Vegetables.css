@@ -1,0 +1,76 @@
+.vegetables-page {
+  width: 90%;
+  margin: 50px auto;
+}
+
+.vegetables-page h2 {
+  text-align: center;
+  color: #2e8b57;
+  margin-bottom: 40px;
+  font-size: 35px;
+}
+
+.vegetables-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.vegetable-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  transition: 0.3s;
+  background: white;
+}
+
+.vegetable-card:hover {
+  transform: translateY(-10px);
+  border: 2px solid orange;
+}
+
+.vegetable-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.vegetable-card h3 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.vegetable-card h4 {
+  color: #2e8b57;
+  margin-bottom: 20px;
+}
+
+.vegetable-card button {
+  padding: 10px 22px;
+  border: none;
+  background: #ff7b54;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.vegetable-card button:hover {
+  background: #ff5722;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .vegetables-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .vegetables-container {
+    grid-template-columns: 1fr;
+  }
+}

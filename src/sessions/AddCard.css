@@ -1,0 +1,142 @@
+.addcard-container {
+  background: #f8f3f0;
+  min-height: 100vh;
+  padding: 50px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.card-title {
+  color: #2e7d32;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fffaf7;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.product-img {
+  width: 170px;
+  height: 130px;
+  object-fit: contain;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.product-info {
+  flex: 1;
+  margin-left: 40px;
+}
+
+.product-info h3 {
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.product-info p {
+  color: #666;
+  font-size: 18px;
+}
+
+.qty {
+  font-size: 18px;
+  color: #555;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+ cursor: pointer;
+}
+
+.cart-summary {
+ margin-top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.total {
+  font-size: 22px;
+  color: #2e7d32;
+}
+
+.checkout-btn {
+  background: #ff8a50;
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.checkout-btn:hover {
+  background: #f36f2c;
+}
+
+.coupon-section {
+  margin-top: 40px;
+  display: flex;
+  gap: 15px;
+}
+
+.coupon-section input {
+  width: 250px;
+  padding: 12px;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+}
+
+.coupon-section button {
+  background: #ff8a50;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.back-btn {
+  margin-top: 40px;
+  background: white;
+  border: 1px solid #2e7d32;
+  color: #2e7d32;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.back-btn:hover {
+  background: #2e7d32;
+  color: white;
+}
+@media (max-width: 768px) {
+  .addcard-container {
+    padding: 20px;
+ }
+  .cart-item {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .cart-summary {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .coupon-section {
+    flex-direction: column;
+  }
+}

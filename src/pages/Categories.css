@@ -1,0 +1,108 @@
+.categories-page{
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    gap: 40px;
+}
+
+/* LEFT SIDEBAR */
+
+.category-sidebar{
+    width: 250px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 30px;
+    height: fit-content;
+}
+
+.category-sidebar h2{
+    color: #2e8b57;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.category-sidebar select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+/* RIGHT PRODUCTS */
+
+.category-products{
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+/* CARD */
+
+.category-card{
+    border: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.category-card:hover{
+    transform: translateY(-8px);
+    border: 2px solid orange;
+}
+
+/* HEART ICON */
+
+.heart-icon{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    color: red;
+    cursor: pointer;
+}
+
+/* IMAGE */
+
+.category-card img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+
+.category-card h3{
+    color: #2e8b57;
+    margin-bottom: 10px;
+}
+
+.category-card h4{
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.category-card p{
+    color: #777;
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+
+.category-card button{
+    padding: 10px 20px;
+    border: none;
+    background: #ff7b54;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-card button:hover{
+    background: #ff5722;
+}

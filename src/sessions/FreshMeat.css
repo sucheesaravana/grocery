@@ -1,0 +1,60 @@
+.meat-page {
+  width: 90%;
+  margin: 50px auto;
+}
+
+.meat-page h2 {
+  text-align: center;
+  color: #2e8b57;
+  font-size: 35px;
+  margin-bottom: 40px;
+}
+
+.meat-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.meat-card {
+  border: 1px solid #ddd;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.meat-card:hover {
+  transform: translateY(-10px);
+  border: 2px solid orange;
+}
+
+.meat-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.meat-card h3 {
+  color: orange;
+  margin-bottom: 10px;
+}
+
+.meat-card h4 {
+  color: #2e8b57;
+  margin-bottom: 20px;
+}
+
+.meat-card button {
+  padding: 10px 22px;
+  border: none;
+  background: #ff7b54;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.meat-card button:hover {
+  background: #ff5722;
+}

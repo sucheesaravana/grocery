@@ -1,0 +1,164 @@
+ .confirmed-page {
+  background: #f8f5f3;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.thank-you {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+ margin-bottom: 30px;
+  color: #666;
+}
+
+.steps .active {
+  color: #ff7f50;
+  font-weight: bold;
+}
+
+.confirmed-box {
+  background: #fff;
+  max-width: 950px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.success-icon {
+  width: 70px;
+  height: 70px;
+  background: #16a34a;
+  color: white;
+  font-size: 36px;
+  border-radius: 50%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.confirmed-box h1 {
+  color: #2e7d32;
+  margin: 20px 0;
+}
+
+.message {
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.summary-box {
+  background: #fff5ef;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.summary-box h3 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.product img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+}
+
+.product div {
+  flex: 1;
+  margin-left: 20px;
+}
+
+.product h4 {
+  color: #2e7d32;
+}
+
+.product span {
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.totals p,
+
+.totals h4 {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+}
+
+.totals h4 {
+  color: #2e7d32;
+}
+
+.next-steps {
+  margin: 30px 0;
+}
+
+.next-steps h3 {
+  color: #2e7d32;
+  margin-bottom: 15px;
+}
+
+.next-steps p {
+  color: #555;
+  margin-bottom: 10px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.shopping-btn {
+  background: #ff7f50;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tracking-btn {
+  background: white;
+  border: 1px solid #333;
+  padding: 14px 28px;
+  border-radius: 6px;
+ cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+ .product {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .steps {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}
